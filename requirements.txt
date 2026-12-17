@@ -9,3 +9,6 @@ seaborn
 fastapi
 uvicorn
 pydantic
+mlflow
+
+python-dotenv
