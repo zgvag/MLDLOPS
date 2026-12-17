@@ -34,3 +34,6 @@ Thumbs.db
 *.pkl
 artifacts/
 models/
+
+mlflow_data/
+mlflow_artifacts/
