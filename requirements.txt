@@ -1,3 +1,4 @@
+
 pandas
 numpy
 scikit-learn
@@ -10,8 +11,7 @@ fastapi
 uvicorn
 pydantic
 mlflow
-
 python-dotenv
-
 pytest
 httpx
+streamlit
