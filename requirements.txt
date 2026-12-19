@@ -12,3 +12,6 @@ pydantic
 mlflow
 
 python-dotenv
+
+pytest
+httpx
